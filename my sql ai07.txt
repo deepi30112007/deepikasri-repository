@@ -1,0 +1,9 @@
+use db1;
+update stud set dept="cs";
+select * from stud;
+insert into stud(*sno,name) values(101,"ddd");
+insert into stud(sno,name) values(102,"eee");
+select * from stud;
+update stud set dept="maths" where sno=101;
+update stud set dept="chemistry" where sno=102;
+select * from stud;
